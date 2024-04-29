@@ -8,7 +8,7 @@
 - "Dish"
 - "Menu"
 
-![Диаграмма без названия-Страница — 2](https://github.com/mariyamurashova/diet_guru/assets/127765865/f87f208f-deb1-4821-8a81-fbad0f2ab462)
+![diet_guru](https://github.com/mariyamurashova/diet_guru/assets/127765865/f31aca58-c1eb-4f97-a393-5d08871f3792)
 
 
 
